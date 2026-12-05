@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mythicupgrades"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:topaz_hunters_knife"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "mythicupgrades:mythic_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "bromax_melees:netherite_hunters_knife"
+  },
+  "addition": {
+    "item": "mythicupgrades:topaz_block"
+  },
+  "result": {
+    "item": "bromax_melees:topaz_hunters_knife"
+  }
+}

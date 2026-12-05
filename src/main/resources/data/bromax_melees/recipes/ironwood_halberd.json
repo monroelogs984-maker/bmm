@@ -1,0 +1,28 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:ironwood_halberd"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  B",
+    " SD",
+    "S D"
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:ingots/ironwood"
+    },
+    "B": {
+      "item": "twilightforest:ironwood_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:ironwood_halberd"
+  }
+}

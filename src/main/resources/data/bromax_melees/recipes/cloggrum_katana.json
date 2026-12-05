@@ -1,0 +1,28 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:cloggrum_katana"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "DB ",
+    "SD "
+  ],
+  "key": {
+    "D": {
+      "item": "undergarden:cloggrum_ingot"
+    },
+    "B": {
+      "item": "undergarden:cloggrum_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:cloggrum_katana"
+  }
+}

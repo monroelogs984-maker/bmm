@@ -1,0 +1,28 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:nether_ruby_sickle"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "B  ",
+    " S "
+  ],
+  "key": {
+    "D": {
+      "item": "betternether:nether_ruby"
+    },
+    "B": {
+      "item": "betternether:nether_ruby_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:nether_ruby_sickle"
+  }
+}

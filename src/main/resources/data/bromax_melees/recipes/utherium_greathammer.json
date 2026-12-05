@@ -1,0 +1,28 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:utherium_greathammer"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DBD",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "D": {
+      "item": "undergarden:utherium_crystal"
+    },
+    "B": {
+      "item": "undergarden:utherium_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:utherium_greathammer"
+  }
+}

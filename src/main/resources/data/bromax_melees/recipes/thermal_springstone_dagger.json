@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:thermal_springstone_dagger"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "B": {
+      "tag": "forge:ingots/thermal_springstone"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:thermal_springstone_dagger"
+  }
+}

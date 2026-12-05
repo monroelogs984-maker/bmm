@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:malarite_mace"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    " B ",
+    "DSD"
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:gems/malarite"
+    },
+    "B": {
+      "item": "eternal_starlight:malarite_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:malarite_mace"
+  }
+}

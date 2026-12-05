@@ -1,0 +1,37 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cucumber"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:inferium_scythe"
+    }
+  ],
+  "type": "cucumber:shaped_transfer_damage",
+  "pattern": [
+    " G ",
+    "BWB",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "mysticalagriculture:inferium_gemstone_block"
+    },
+    "B": {
+      "item": "mysticalagriculture:inferium_ingot_block"
+    },
+    "W": {
+      "item": "bromax_melees:diamond_scythe"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:inferium_scythe"
+  },
+  "transfer_nbt": true
+}

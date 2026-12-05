@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:amaramber_scythe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BDD",
+    "S  ",
+    "S  "
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:ingots/amaramber"
+    },
+    "B": {
+      "tag": "forge:ingots/amaramber"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:amaramber_scythe"
+  }
+}

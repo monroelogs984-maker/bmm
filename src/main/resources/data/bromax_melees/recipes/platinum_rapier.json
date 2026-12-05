@@ -1,0 +1,28 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:platinum_rapier"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "SD "
+  ],
+  "key": {
+    "D": {
+      "tag": "wyrmroost:platinum_ingots"
+    },
+    "B": {
+      "item": "wyrmroost:platinum_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:platinum_rapier"
+  }
+}

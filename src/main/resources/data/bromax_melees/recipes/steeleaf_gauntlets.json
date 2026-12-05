@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:steeleaf_gauntlets"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:ingots/steeleaf"
+    },
+    "B": {
+      "item": "twilightforest:steeleaf_block"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:steeleaf_gauntlets"
+  }
+}

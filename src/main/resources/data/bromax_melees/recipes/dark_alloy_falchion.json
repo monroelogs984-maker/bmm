@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "goety"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:dark_alloy_falchion"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    " B ",
+    "S  "
+  ],
+  "key": {
+    "B": {
+      "item": "goety:dark_metal_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:dark_alloy_falchion"
+  }
+}

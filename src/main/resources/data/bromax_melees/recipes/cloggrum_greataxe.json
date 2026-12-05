@@ -1,0 +1,28 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:cloggrum_greataxe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "II ",
+    "BS ",
+    " S "
+  ],
+  "key": {
+    "B": {
+      "item": "undergarden:cloggrum_block"
+    },
+    "I": {
+      "item": "undergarden:cloggrum_ingot"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:cloggrum_greataxe"
+  }
+}

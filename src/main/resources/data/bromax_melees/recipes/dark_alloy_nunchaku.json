@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "goety"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:dark_alloy_nunchaku"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  B",
+    " C ",
+    "D  "
+  ],
+  "key": {
+    "D": {
+      "item": "goety:dark_ingot"
+    },
+    "B": {
+      "item": "goety:dark_metal_block"
+    },
+    "C": {
+      "item": "minecraft:chain"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:dark_alloy_nunchaku"
+  }
+}

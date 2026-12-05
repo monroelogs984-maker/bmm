@@ -1,0 +1,31 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:knightmetal_whip"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " BD",
+    " L ",
+    " S "
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:ingots/knightmetal"
+    },
+    "B": {
+      "item": "twilightforest:knightmetal_block"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:knightmetal_whip"
+  }
+}

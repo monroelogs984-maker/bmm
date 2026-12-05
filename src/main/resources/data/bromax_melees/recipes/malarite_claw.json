@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:malarite_claw"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "DBD",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:gems/malarite"
+    },
+    "B": {
+      "item": "eternal_starlight:malarite_block"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:malarite_claw"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:flaming_ruby_handaxe"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "betternether:flaming_ruby_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "bromax_melees:nether_ruby_handaxe"
+  },
+  "addition": {
+    "item": "minecraft:sculk_catalyst"
+  },
+  "result": {
+    "item": "bromax_melees:flaming_ruby_handaxe"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "gaiadimension"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:sugilite_warhammer"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "DB ",
+    " S "
+  ],
+  "key": {
+    "D": {
+      "item": "gaiadimension:sugilite"
+    },
+    "B": {
+      "item": "gaiadimension:sugilite_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:sugilite_warhammer"
+  }
+}

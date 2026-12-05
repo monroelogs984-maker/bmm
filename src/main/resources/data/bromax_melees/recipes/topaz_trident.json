@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mythicupgrades"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:topaz_trident"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "mythicupgrades:mythic_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "bromax_melees:netherite_trident"
+  },
+  "addition": {
+    "item": "mythicupgrades:topaz_block"
+  },
+  "result": {
+    "item": "bromax_melees:topaz_trident"
+  }
+}

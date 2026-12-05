@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:deepsilver_stiletto"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  B",
+    " I ",
+    "S  "
+  ],
+  "key": {
+    "B": {
+      "item": "eternal_starlight:deepsilver_block"
+    },
+    "I": {
+      "tag": "forge:ingots/deepsilver"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:deepsilver_stiletto"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:flowglaze_longsword"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "eternal_starlight:flowglaze_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "bromax_melees:glacite_longsword"
+  },
+  "addition": {
+    "item": "eternal_starlight:flowglaze"
+  },
+  "result": {
+    "item": "bromax_melees:flowglaze_longsword"
+  }
+}

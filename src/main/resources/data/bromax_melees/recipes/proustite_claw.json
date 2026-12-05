@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "gaiadimension"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:proustite_claw"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "DBD",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "gaiadimension:proustite"
+    },
+    "B": {
+      "item": "gaiadimension:proustite_block"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:proustite_claw"
+  }
+}

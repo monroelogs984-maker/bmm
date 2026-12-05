@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:glacite_lumberaxe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " BD",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:gems/glacite"
+    },
+    "B": {
+      "item": "eternal_starlight:glacite_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:glacite_lumberaxe"
+  }
+}

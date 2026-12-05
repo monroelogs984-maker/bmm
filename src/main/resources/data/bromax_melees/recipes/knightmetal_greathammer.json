@@ -1,0 +1,28 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:knightmetal_greathammer"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DBD",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:ingots/knightmetal"
+    },
+    "B": {
+      "item": "twilightforest:knightmetal_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:knightmetal_greathammer"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:hexium_claw"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "DBD",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "primalmagick:hexium_ingot"
+    },
+    "B": {
+      "item": "primalmagick:hexium_block"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:hexium_claw"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "gaiadimension"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:benitoite_greatsword"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "DBD",
+    "DSD"
+  ],
+  "key": {
+    "D": {
+      "item": "gaiadimension:benitoite"
+    },
+    "B": {
+      "item": "gaiadimension:benitoite_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:benitoite_greatsword"
+  }
+}

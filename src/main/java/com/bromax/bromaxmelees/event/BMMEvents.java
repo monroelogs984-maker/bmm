@@ -1,5 +1,10 @@
 package com.bromax.bromaxmelees.event;
 
+import net.minecraft.tags.DamageTypeTags;
+import net.minecraftforge.event.entity.living.LivingDamageEvent;
+import net.minecraftforge.event.entity.living.LivingEvent;
+import net.minecraftforge.event.entity.living.LivingHurtEvent;
+import net.minecraftforge.fml.common.Mod;
 import com.bromax.bromaxmelees.BromaxMelees;
 import com.bromax.bromaxmelees.item.BMMWeapon;
 import com.bromax.bromaxmelees.weapon.IWeaponCategoryItem;
@@ -12,27 +17,25 @@ import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.item.ItemStack;
-import net.minecraftforge.event.entity.living.LivingDamageEvent;
-import net.minecraftforge.event.entity.living.LivingEvent;
-import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.fml.common.Mod;
 
 import java.util.HashMap;
 import java.util.Map;
 import java.util.UUID;
 
-@Mod.EventBusSubscriber(modid = BromaxMelees.MOD_ID, bus = Mod.EventBusSubscriber.Bus.FORGE)
+@Mod.EventBusSubscriber(modid = BromaxMelees.MOD_ID)
 public final class BMMEvents {
 
-    // AP: ThreadLocal passes the pierce bonus from LivingHurtEvent to LivingDamageEvent.
-    // Always reset at the start of every LivingHurtEvent so stale values never bleed
-    // across unrelated attacks (e.g. when the hurt event is cancelled by a shield).
+    // AP: ThreadLocal passes the pierce bonus from LivingHurtEvent (pre-armor)
+    // to LivingDamageEvent (post-armor). Always reset at the start of every incoming
+    // event so stale values never bleed across unrelated attacks (e.g. when the hit is
+    // cancelled by a shield).
     private static final ThreadLocal<Float> AP_PIERCE_BONUS = ThreadLocal.withInitial(() -> 0f);
 
-    // HS: single UUID for the transient movement speed modifier on any entity.
+    // HS: single id for the transient movement speed modifier on any entity.
     // Safe to reuse across entities — each entity has its own AttributeInstance.
-    private static final UUID HS_UUID = UUID.fromString("b8a7c3d1-4e2f-4a1b-9c3d-5f6e7a8b9c0d");
+    private static final UUID HS_ID = UUID.nameUUIDFromBytes(
+            (BromaxMelees.MOD_ID + ":hard_strike").getBytes(java.nio.charset.StandardCharsets.UTF_8));
     private static final Map<UUID, Long> HS_EXPIRY = new HashMap<>();
 
     // -------------------------------------------------------------------------
@@ -40,7 +43,7 @@ public final class BMMEvents {
     // -------------------------------------------------------------------------
 
     @SubscribeEvent
-    public static void onLivingHurt(LivingHurtEvent event) {
+    public static void onIncomingDamage(LivingHurtEvent event) {
         AP_PIERCE_BONUS.set(0f); // always clear so cancelled hits don't leak
 
         Entity attacker = event.getSource().getDirectEntity();
@@ -60,8 +63,8 @@ public final class BMMEvents {
     // -------------------------------------------------------------------------
 
     @SubscribeEvent
-    public static void onLivingDamage(LivingDamageEvent event) {
-        // AP: inject pierce bonus computed in LivingHurtEvent
+    public static void onLivingDamagePre(LivingDamageEvent event) {
+        // AP: inject pierce bonus computed in the incoming damage event
         float pierceBonus = AP_PIERCE_BONUS.get();
         if (pierceBonus > 0f) {
             event.setAmount(event.getAmount() + pierceBonus);
@@ -81,18 +84,18 @@ public final class BMMEvents {
     }
 
     // -------------------------------------------------------------------------
-    // LivingTickEvent — expires Hard Strike speed debuff
+    // LivingEvent.LivingTickEvent — expires Hard Strike speed debuff
     // -------------------------------------------------------------------------
 
     @SubscribeEvent
-    public static void onLivingTick(LivingEvent.LivingTickEvent event) {
+    public static void onEntityTick(LivingEvent.LivingTickEvent event) {
         LivingEntity entity = event.getEntity();
         Long expiry = HS_EXPIRY.get(entity.getUUID());
         if (expiry == null) return;
 
         if (entity.level().getGameTime() >= expiry) {
             AttributeInstance attr = entity.getAttribute(Attributes.MOVEMENT_SPEED);
-            if (attr != null) attr.removeModifier(HS_UUID);
+            if (attr != null) attr.removeModifier(HS_ID);
             HS_EXPIRY.remove(entity.getUUID());
         }
     }
@@ -108,9 +111,9 @@ public final class BMMEvents {
         if (!attacker.getOffhandItem().isEmpty()) return;
 
         float multiplier = switch (level) {
-            case 1 -> 1.10f;
-            case 2 -> 1.25f;
-            default -> 1.40f;
+            case 1 -> 1.05f;
+            case 2 -> 1.11f;
+            default -> 1.16f;
         };
         event.setAmount(event.getAmount() * multiplier);
     }
@@ -120,9 +123,9 @@ public final class BMMEvents {
         if (level == 0) return;
 
         float pierceFraction = switch (level) {
-            case 1 -> 0.15f;
-            case 2 -> 0.40f;
-            default -> 0.75f;
+            case 1 -> 0.20f;
+            case 2 -> 0.45f;
+            default -> 0.70f;
         };
 
         LivingEntity target = event.getEntity();
@@ -130,7 +133,8 @@ public final class BMMEvents {
         float armor = (float) target.getAttributeValue(Attributes.ARMOR);
         float toughness = (float) target.getAttributeValue(Attributes.ARMOR_TOUGHNESS);
 
-        float postArmor = CombatRules.getDamageAfterAbsorb(rawDamage, armor, toughness);
+        float postArmor = event.getSource().is(DamageTypeTags.BYPASSES_ARMOR) ? rawDamage
+                : CombatRules.getDamageAfterAbsorb(rawDamage, armor, toughness);
         float blocked = rawDamage - postArmor;
         AP_PIERCE_BONUS.set(blocked * pierceFraction);
     }
@@ -142,21 +146,21 @@ public final class BMMEvents {
         float slow = switch (level) {
             case 1 -> -0.20f;
             case 2 -> -0.40f;
-            default -> -0.70f;
+            default -> -0.50f;
         };
         int durationTicks = switch (level) {
-            case 1 -> 36;  // 1.8s
-            case 2 -> 40;  // 2.0s
-            default -> 42; // 2.1s
+            case 1 -> 30;  // 1.5s
+            case 2 -> 34;  // 1.7s
+            default -> 40; // 2.0s
         };
 
         LivingEntity target = event.getEntity();
         AttributeInstance attr = target.getAttribute(Attributes.MOVEMENT_SPEED);
         if (attr == null) return;
 
-        attr.removeModifier(HS_UUID); // clear any existing debuff before refreshing
+        attr.removeModifier(HS_ID); // clear any existing debuff before refreshing
         attr.addTransientModifier(new AttributeModifier(
-                HS_UUID, "bmm:hard_strike", slow, AttributeModifier.Operation.MULTIPLY_TOTAL));
+                HS_ID, "BMM hard strike", slow, AttributeModifier.Operation.MULTIPLY_TOTAL));
 
         HS_EXPIRY.put(target.getUUID(), target.level().getGameTime() + durationTicks);
     }
@@ -165,11 +169,13 @@ public final class BMMEvents {
                                       IWeaponCategoryItem weaponItem) {
         int level = traitLevel(profile, WeaponTrait.R);
         if (level == 0) return;
+        // bosses can't be executed
+        if (event.getEntity().getType().is(net.minecraftforge.common.Tags.EntityTypes.BOSSES)) return;
 
         float multiplier = switch (level) {
-            case 1 -> 0.6f;
-            case 2 -> 1.2f;
-            default -> 1.8f;
+            case 1 -> 0.4f;
+            case 2 -> 0.8f;
+            default -> 1.2f;
         };
 
         float effectiveDamage = (weaponItem instanceof BMMWeapon bmmWeapon)

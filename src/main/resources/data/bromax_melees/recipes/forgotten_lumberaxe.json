@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:forgotten_lumberaxe"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "undergarden:forgotten_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "bromax_melees:cloggrum_lumberaxe"
+  },
+  "addition": {
+    "item": "undergarden:forgotten_block"
+  },
+  "result": {
+    "item": "bromax_melees:forgotten_lumberaxe"
+  }
+}

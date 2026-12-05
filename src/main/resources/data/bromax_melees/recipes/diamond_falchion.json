@@ -1,9 +1,19 @@
 {
   "type": "minecraft:crafting_shaped",
-  "pattern": ["   ", " B ", "S  "],
+  "pattern": [
+    "   ",
+    " B ",
+    "S  "
+  ],
   "key": {
-    "B": {"item": "minecraft:diamond_block"},
-    "S": {"item": "minecraft:stick"}
+    "B": {
+      "item": "minecraft:diamond_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
   },
-  "result": {"item": "bromax_melees:diamond_falchion", "count": 1}
+  "result": {
+    "item": "bromax_melees:diamond_falchion"
+  }
 }

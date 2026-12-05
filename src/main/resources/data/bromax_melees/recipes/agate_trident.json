@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "gaiadimension"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:agate_trident"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    "DSD",
+    " S "
+  ],
+  "key": {
+    "D": {
+      "tag": "gaiadimension:agate_tiles"
+    },
+    "B": {
+      "tag": "gaiadimension:agate_tiles"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:agate_trident"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "gaiadimension"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:sugilite_nunchaku"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  B",
+    " C ",
+    "D  "
+  ],
+  "key": {
+    "D": {
+      "item": "gaiadimension:sugilite"
+    },
+    "B": {
+      "item": "gaiadimension:sugilite_block"
+    },
+    "C": {
+      "item": "minecraft:chain"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:sugilite_nunchaku"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ars_nouveau"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:enchanters_scythe"
+    }
+  ],
+  "type": "ars_nouveau:enchanting_apparatus",
+  "keepNbtOfReagent": true,
+  "pedestalItems": [
+    {
+      "tag": "forge:storage_blocks/diamond"
+    },
+    {
+      "tag": "forge:storage_blocks/gold"
+    },
+    {
+      "tag": "forge:storage_blocks/gold"
+    },
+    {
+      "tag": "forge:storage_blocks/source"
+    },
+    {
+      "tag": "forge:storage_blocks/source"
+    }
+  ],
+  "reagent": [
+    {
+      "item": "bromax_melees:diamond_scythe"
+    }
+  ],
+  "sourceCost": 0,
+  "output": {
+    "item": "bromax_melees:enchanters_scythe"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:steeleaf_halberd"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  B",
+    " SD",
+    "S D"
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:ingots/steeleaf"
+    },
+    "B": {
+      "item": "twilightforest:steeleaf_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:steeleaf_halberd"
+  }
+}

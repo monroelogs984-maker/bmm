@@ -4,28 +4,17 @@ package com.bromax.bromaxmelees.weapon;
  * The 4 core weapon traits. Each trait has 1–3 levels. Weapons carry 2–4 traits total.
  * Traits are broadly distributed so players learn them once and they apply everywhere.
  *
- * AP  — Armor Piercing:  ignores a portion of target armor on hit
- *          AP1: ignore 15% of armor
- *          AP2: ignore 40% of armor
- *          AP3: ignore 75% of armor
+ * AP  — Armor Piercing:  gets back part of the damage the target's armor blocked
+ *          AP1: 20%    AP2: 45%    AP3: 70%
  *
  * TH  — Two-Handed:     damage bonus when the offhand slot is empty
- *          TH1: +10% damage
- *          TH2: +25% damage
- *          TH3: +40% damage (reserved for greatsword-tier weapons)
+ *          TH1: +5%    TH2: +11%   TH3: +16%
  *
- * HS  — Hard Strike:    raw movement speed reduction on hit (NOT a potion effect —
- *                       immune mobs are not exempt)
- *          HS1: −20% speed for 1.8s
- *          HS2: −40% speed for 2.0s
- *          HS3: −70% speed for 2.1s
+ * HS  — Hard Strike:    movement speed reduction on hit (an attribute, NOT a potion effect)
+ *          HS1: −20% for 1.5s    HS2: −40% for 1.7s    HS3: −50% for 2.0s
  *
- * R   — Rageful:        if an attack would leave an enemy near-death, it finishes them
- *                       off. Threshold is proportionate to weapon damage, NOT enemy max
- *                       HP — prevents boss trivialization by fast low-damage weapons.
- *          R1: execute if remaining HP < 0.6× weapon damage
- *          R2: execute if remaining HP < 1.2× weapon damage
- *          R3: execute if remaining HP < 1.8× weapon damage
+ * R   — Rageful:        finishes off a non-boss left below a multiple of the weapon's damage
+ *          R1: 0.4×    R2: 0.8×    R3: 1.2×
  */
 public enum WeaponTrait {
 

@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:nether_ruby_handaxe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "B  ",
+    " S "
+  ],
+  "key": {
+    "B": {
+      "item": "betternether:nether_ruby_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:nether_ruby_handaxe"
+  }
+}

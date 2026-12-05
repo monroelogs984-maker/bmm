@@ -1,0 +1,37 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cucumber"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:awakened_supremium_falchion"
+    }
+  ],
+  "type": "cucumber:shaped_transfer_damage",
+  "pattern": [
+    " G ",
+    "BWB",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "mysticalagriculture:awakened_supremium_gemstone_block"
+    },
+    "B": {
+      "item": "mysticalagriculture:awakened_supremium_ingot_block"
+    },
+    "W": {
+      "item": "bromax_melees:supremium_falchion"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:awakened_supremium_falchion"
+  },
+  "transfer_nbt": true
+}

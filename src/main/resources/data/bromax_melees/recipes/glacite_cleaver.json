@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:glacite_cleaver"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    " DB",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:gems/glacite"
+    },
+    "B": {
+      "item": "eternal_starlight:glacite_block"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:glacite_cleaver"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:red_geode_cleaver"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    " DB",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "wyrmroost:red_geode"
+    },
+    "B": {
+      "item": "wyrmroost:red_geode_block"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:red_geode_cleaver"
+  }
+}

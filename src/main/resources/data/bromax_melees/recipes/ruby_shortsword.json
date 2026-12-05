@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mythicupgrades"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:ruby_shortsword"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "mythicupgrades:mythic_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "bromax_melees:netherite_shortsword"
+  },
+  "addition": {
+    "item": "mythicupgrades:ruby_block"
+  },
+  "result": {
+    "item": "bromax_melees:ruby_shortsword"
+  }
+}

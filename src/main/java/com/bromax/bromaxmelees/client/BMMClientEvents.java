@@ -1,5 +1,6 @@
 package com.bromax.bromaxmelees.client;
 
+import net.minecraftforge.fml.common.Mod;
 import com.bromax.bromaxmelees.BromaxMelees;
 import com.bromax.bromaxmelees.weapon.IWeaponCategoryItem;
 import com.bromax.bromaxmelees.weapon.WeaponProfile;
@@ -7,13 +8,12 @@ import com.bromax.bromaxmelees.weapon.WeaponTrait;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.event.entity.player.ItemTooltipEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
-import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.event.entity.player.ItemTooltipEvent;
 
 import java.util.List;
 
-@Mod.EventBusSubscriber(modid = BromaxMelees.MOD_ID, bus = Mod.EventBusSubscriber.Bus.FORGE, value = Dist.CLIENT)
+@Mod.EventBusSubscriber(modid = BromaxMelees.MOD_ID, value = Dist.CLIENT)
 public final class BMMClientEvents {
 
     @SubscribeEvent
@@ -33,6 +33,10 @@ public final class BMMClientEvents {
         }
         if (insertAt < 0) insertAt = tooltip.size();
 
+        if (com.bromax.bromaxmelees.compat.BHBCompat.isPresent()) {
+            String reach = com.bromax.bromaxmelees.compat.BHBCompat.reachLine(event.getItemStack());
+            if (reach != null) tooltip.add(insertAt++, Component.literal(reach).withStyle(ChatFormatting.AQUA));
+        }
         for (WeaponTrait.Instance t : profile.traits) {
             tooltip.add(insertAt++, Component.literal(traitDisplayName(t)).withStyle(ChatFormatting.AQUA));
         }

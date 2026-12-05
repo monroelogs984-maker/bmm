@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:cincinnasite_cleaver"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    " DB",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "betternether:cincinnasite_ingot"
+    },
+    "B": {
+      "item": "betternether:cincinnasite_block"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:cincinnasite_cleaver"
+  }
+}

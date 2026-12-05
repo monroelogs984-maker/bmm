@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mythicupgrades"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:sapphire_whip"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "mythicupgrades:mythic_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "bromax_melees:netherite_whip"
+  },
+  "addition": {
+    "item": "mythicupgrades:sapphire_block"
+  },
+  "result": {
+    "item": "bromax_melees:sapphire_whip"
+  }
+}

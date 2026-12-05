@@ -7,7 +7,7 @@
     "item": "bromax_melees:diamond_falchion"
   },
   "addition": {
-    "item": "minecraft:netherite_ingot"
+    "item": "minecraft:netherite_block"
   },
   "result": {
     "item": "bromax_melees:netherite_falchion"

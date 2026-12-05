@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "gaiadimension"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:diopside_cleaver"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    " DB",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "gaiadimension:diopside"
+    },
+    "B": {
+      "item": "gaiadimension:diopside_block"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:diopside_cleaver"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:thermal_springstone_gauntlets"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:ingots/thermal_springstone"
+    },
+    "B": {
+      "tag": "forge:ingots/thermal_springstone"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:thermal_springstone_gauntlets"
+  }
+}

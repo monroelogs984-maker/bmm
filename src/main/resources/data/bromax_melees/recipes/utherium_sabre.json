@@ -1,0 +1,28 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:utherium_sabre"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  D",
+    " B ",
+    "S  "
+  ],
+  "key": {
+    "D": {
+      "item": "undergarden:utherium_crystal"
+    },
+    "B": {
+      "item": "undergarden:utherium_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:utherium_sabre"
+  }
+}

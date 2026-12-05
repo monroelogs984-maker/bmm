@@ -1,0 +1,37 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cucumber"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:prudentium_lumberaxe"
+    }
+  ],
+  "type": "cucumber:shaped_transfer_damage",
+  "pattern": [
+    " G ",
+    "BWB",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "mysticalagriculture:prudentium_gemstone_block"
+    },
+    "B": {
+      "item": "mysticalagriculture:prudentium_ingot_block"
+    },
+    "W": {
+      "item": "bromax_melees:inferium_lumberaxe"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:prudentium_lumberaxe"
+  },
+  "transfer_nbt": true
+}

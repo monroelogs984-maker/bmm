@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mythicupgrades"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:jade_flail"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "mythicupgrades:mythic_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "bromax_melees:netherite_flail"
+  },
+  "addition": {
+    "item": "mythicupgrades:jade_block"
+  },
+  "result": {
+    "item": "bromax_melees:jade_flail"
+  }
+}

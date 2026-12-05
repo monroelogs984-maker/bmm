@@ -1,0 +1,39 @@
+{
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:ingots/silver"
+      }
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:tag_empty",
+        "tag": "forge:storage_blocks/silver"
+      }
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:silver_gauntlets"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:ingots/silver"
+    },
+    "B": {
+      "tag": "forge:storage_blocks/silver"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:silver_gauntlets"
+  }
+}

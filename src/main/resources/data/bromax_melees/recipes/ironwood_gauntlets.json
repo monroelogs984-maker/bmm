@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:ironwood_gauntlets"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:ingots/ironwood"
+    },
+    "B": {
+      "item": "twilightforest:ironwood_block"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:ironwood_gauntlets"
+  }
+}

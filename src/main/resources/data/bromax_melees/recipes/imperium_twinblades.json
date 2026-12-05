@@ -1,0 +1,37 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cucumber"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:imperium_twinblades"
+    }
+  ],
+  "type": "cucumber:shaped_transfer_damage",
+  "pattern": [
+    " G ",
+    "BWB",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "mysticalagriculture:imperium_gemstone_block"
+    },
+    "B": {
+      "item": "mysticalagriculture:imperium_ingot_block"
+    },
+    "W": {
+      "item": "bromax_melees:tertium_twinblades"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:imperium_twinblades"
+  },
+  "transfer_nbt": true
+}

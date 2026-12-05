@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "unusualfishmod"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:ancient_cleaver"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "unusualfishmod:ancient_weapon_smithing_template"
+  },
+  "base": {
+    "item": "bromax_melees:diamond_cleaver"
+  },
+  "addition": {
+    "item": "unusualfishmod:depth_claw"
+  },
+  "result": {
+    "item": "bromax_melees:ancient_cleaver"
+  }
+}

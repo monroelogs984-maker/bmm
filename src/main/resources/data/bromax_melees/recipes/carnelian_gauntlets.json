@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "gaiadimension"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:carnelian_gauntlets"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "D": {
+      "item": "gaiadimension:carnelian"
+    },
+    "B": {
+      "item": "gaiadimension:carnelian_block"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:carnelian_gauntlets"
+  }
+}

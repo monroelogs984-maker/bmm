@@ -1,10 +1,11 @@
 package com.bromax.bromaxmelees.item;
 
+import com.bromax.bromaxmelees.BromaxMelees;
 import com.bromax.bromaxmelees.weapon.WeaponCategory;
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
-import net.minecraftforge.registries.DeferredRegister;
-import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
+import net.minecraftforge.registries.DeferredRegister;
 
 import java.util.EnumMap;
 import java.util.Map;
@@ -12,7 +13,7 @@ import java.util.Map;
 public final class BMMItems {
 
     public static final DeferredRegister<Item> ITEMS =
-            DeferredRegister.create(ForgeRegistries.ITEMS, "bromax_melees");
+            DeferredRegister.create(net.minecraft.core.registries.Registries.ITEM, BromaxMelees.MOD_ID);
 
     private static final Map<WeaponCategory, WeaponEntry> BY_CATEGORY =
             new EnumMap<>(WeaponCategory.class);
@@ -29,10 +30,13 @@ public final class BMMItems {
     public static final WeaponEntry FLAMBERGE          = entry(WeaponCategory.FLAMBERGE);
     public static final WeaponEntry EXECUTIONERS_SWORD = entry(WeaponCategory.EXECUTIONERS_SWORD);
     public static final WeaponEntry FALCHION           = entry(WeaponCategory.FALCHION);
+    public static final WeaponEntry TWINBLADES         = entry(WeaponCategory.TWINBLADES);
 
     // ---- Knives ----
     public static final WeaponEntry DAGGER             = entry(WeaponCategory.DAGGER);
     public static final WeaponEntry HUNTERS_KNIFE      = entry(WeaponCategory.HUNTERS_KNIFE);
+    public static final WeaponEntry SAI                = entry(WeaponCategory.SAI);
+    public static final WeaponEntry STILETTO           = entry(WeaponCategory.STILETTO);
 
     // ---- Polearms ----
     public static final WeaponEntry SPEAR              = entry(WeaponCategory.SPEAR);
@@ -40,6 +44,7 @@ public final class BMMItems {
     public static final WeaponEntry HALBERD            = entry(WeaponCategory.HALBERD);
     public static final WeaponEntry GLAIVE             = entry(WeaponCategory.GLAIVE);
     public static final WeaponEntry LANCE              = entry(WeaponCategory.LANCE);
+    public static final WeaponEntry PIKE               = entry(WeaponCategory.PIKE);
 
     // ---- Blunt ----
     public static final WeaponEntry MACE               = entry(WeaponCategory.MACE);
@@ -53,6 +58,7 @@ public final class BMMItems {
     public static final WeaponEntry BATTLEAXE          = entry(WeaponCategory.BATTLEAXE);
     public static final WeaponEntry CLEAVER            = entry(WeaponCategory.CLEAVER);
     public static final WeaponEntry LUMBERAXE          = entry(WeaponCategory.LUMBERAXE);
+    public static final WeaponEntry GREATAXE           = entry(WeaponCategory.GREATAXE);
 
     // ---- Other melee ----
     public static final WeaponEntry SCYTHE             = entry(WeaponCategory.SCYTHE);
@@ -64,16 +70,17 @@ public final class BMMItems {
     public static final WeaponEntry WHIP               = entry(WeaponCategory.WHIP);
     public static final WeaponEntry STAFF              = entry(WeaponCategory.STAFF);
 
-    // ---- BMM additions ----
-    public static final WeaponEntry SAI                = entry(WeaponCategory.SAI);
-    public static final WeaponEntry TWINBLADES         = entry(WeaponCategory.TWINBLADES);
+    // ---- Blocks ----
+    public static final RegistryObject<BlockItem> WEAPONRY_RACK =
+            ITEMS.register("weaponry_rack", () -> new BlockItem(BMMBlocks.WEAPONRY_RACK.get(), new Item.Properties()));
 
     private static WeaponEntry entry(WeaponCategory cat) {
         String id = cat.id();
-        RegistryObject<BMMWeapon> iron      = ITEMS.register(id,               () -> new BMMWeapon(cat, BMMTier.IRON));
+        RegistryObject<BMMWeapon> iron      = ITEMS.register(id,                () -> new BMMWeapon(cat, BMMTier.IRON));
+        RegistryObject<BMMWeapon> gold      = ITEMS.register("gold_"      + id, () -> new BMMWeapon(cat, BMMTier.GOLD));
         RegistryObject<BMMWeapon> diamond   = ITEMS.register("diamond_"   + id, () -> new BMMWeapon(cat, BMMTier.DIAMOND));
         RegistryObject<BMMWeapon> netherite = ITEMS.register("netherite_" + id, () -> new BMMWeapon(cat, BMMTier.NETHERITE));
-        WeaponEntry e = new WeaponEntry(iron, diamond, netherite);
+        WeaponEntry e = new WeaponEntry(iron, gold, diamond, netherite);
         BY_CATEGORY.put(cat, e);
         return e;
     }

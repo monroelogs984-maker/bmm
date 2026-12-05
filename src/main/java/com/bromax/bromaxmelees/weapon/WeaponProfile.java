@@ -221,6 +221,19 @@ public final class WeaponProfile {
         // TH1+AP1+R1 → sum=3 → 0.9
         register(WeaponCategory.TWINBLADES,          4.9f, 1.95f, 220, 0.9f, 90, 0.3f,
                 WeaponTrait.TH.at(1), WeaponTrait.AP.at(1), WeaponTrait.R.at(1));
+
+        // ---- 1.3.0 ----
+        // TH1+AP1+R1 → sum=3 → 0.9
+        register(WeaponCategory.PIKE,               10.6f, 0.90f, 260, 0.9f, 60, 0.67f,
+                WeaponTrait.TH.at(1), WeaponTrait.AP.at(1), WeaponTrait.R.at(1));
+
+        // R3 → sum=3 → 0.9
+        register(WeaponCategory.STILETTO,            4.0f, 2.40f, 170, 0.9f, 40, 0.83f,
+                WeaponTrait.R.at(3));
+
+        // TH1+HS1+R1 → sum=3 → 0.9
+        register(WeaponCategory.GREATAXE,           12.8f, 0.75f, 340, 0.9f, 60, 0.56f,
+                WeaponTrait.TH.at(1), WeaponTrait.HS.at(1), WeaponTrait.R.at(1));
     }
 
     private static void register(WeaponCategory cat, float damage, float speed,

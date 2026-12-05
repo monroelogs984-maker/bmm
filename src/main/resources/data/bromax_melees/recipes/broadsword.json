@@ -1,10 +1,22 @@
 {
   "type": "minecraft:crafting_shaped",
-  "pattern": [" B ", " I ", " S "],
+  "pattern": [
+    " B ",
+    " I ",
+    " S "
+  ],
   "key": {
-    "B": {"item": "minecraft:iron_block"},
-    "I": {"item": "minecraft:iron_ingot"},
-    "S": {"item": "minecraft:stick"}
+    "B": {
+      "item": "minecraft:iron_block"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
   },
-  "result": {"item": "bromax_melees:broadsword", "count": 1}
+  "result": {
+    "item": "bromax_melees:broadsword"
+  }
 }

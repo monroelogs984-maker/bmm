@@ -1,10 +1,22 @@
 {
   "type": "minecraft:crafting_shaped",
-  "pattern": [" D ", " B ", " S "],
+  "pattern": [
+    " D ",
+    " B ",
+    " S "
+  ],
   "key": {
-    "D": {"item": "minecraft:diamond"},
-    "B": {"item": "minecraft:diamond_block"},
-    "S": {"item": "minecraft:stick"}
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "B": {
+      "item": "minecraft:diamond_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
   },
-  "result": {"item": "bromax_melees:diamond_longsword", "count": 1}
+  "result": {
+    "item": "bromax_melees:diamond_longsword"
+  }
 }

@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bromax_melees:fiery_cleaver"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    " DB",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "tag": "forge:ingots/fiery"
+    },
+    "B": {
+      "item": "twilightforest:fiery_block"
+    }
+  },
+  "result": {
+    "item": "bromax_melees:fiery_cleaver"
+  }
+}
