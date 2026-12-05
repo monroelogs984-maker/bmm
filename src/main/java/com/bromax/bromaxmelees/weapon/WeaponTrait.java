@@ -5,16 +5,16 @@ package com.bromax.bromaxmelees.weapon;
  * Traits are broadly distributed so players learn them once and they apply everywhere.
  *
  * AP  — Armor Piercing:  gets back part of the damage the target's armor blocked
- *          AP1: 15%    AP2: 35%    AP3: 60%
+ *          AP1: 20%    AP2: 45%    AP3: 70%
  *
  * TH  — Two-Handed:     damage bonus when the offhand slot is empty
- *          TH1: +15%   TH2: +25%   TH3: +35%
+ *          TH1: +5%    TH2: +11%   TH3: +12%
  *
  * HS  — Hard Strike:    movement speed reduction on hit (an attribute, NOT a potion effect)
- *          HS1: −20% for 1.8s    HS2: −35% for 2.0s    HS3: −55% for 2.1s
+ *          HS1: −20% for 1.5s    HS2: −40% for 1.7s    HS3: −50% for 2.0s
  *
  * R   — Rageful:        finishes off a non-boss left below a multiple of the weapon's damage
- *          R1: 0.5×    R2: 1.0×    R3: 1.6×
+ *          R1: 0.3×    R2: 0.7×    R3: 1.0×
  */
 public enum WeaponTrait {
 
