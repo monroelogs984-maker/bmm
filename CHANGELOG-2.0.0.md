@@ -1,4 +1,4 @@
-# BMM 2.0.0 (1.21.1 NeoForge)
+# 2.0.0-1.21.1
 
 **BMM Extras is now part of this mod. Remove the BMM Extras jar.** Old Extras weapons convert to the new IDs; back up your world first.
 
