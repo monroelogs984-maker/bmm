@@ -4,9 +4,9 @@ license="Creative Commons 4.0"
 
 [[mods]]
     modId="bromax_melees"
-    version="1.2.2-1.21.1"
+    version="2.0.0-1.21.1"
     displayName="BROMAX's Many Melees"
-    description="Weapon content mod for BROMAX's Haphazard Battle. Adds 37 weapon types across swords, knives, polearms, blunt, axes, and more."
+    description="Weapon content mod for BROMAX's Haphazard Battle: 40 melee weapon types in iron, gold, diamond and netherite, plus materials from supported mods."
 
 [[dependencies.bromax_melees]]
     modId="neoforge"
@@ -20,4 +20,113 @@ license="Creative Commons 4.0"
     type="required"
     versionRange="[1.21.1,1.22)"
     ordering="NONE"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="twilightforest"
+    type="optional"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="undergarden"
+    type="optional"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="betterend"
+    type="optional"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="betternether"
+    type="optional"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="primalmagic"
+    type="optional"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="wyrmroost"
+    type="optional"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="druidcraftrg"
+    type="optional"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="mythicupgrades"
+    type="optional"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="goety"
+    type="optional"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="abyssborne"
+    type="optional"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="gaiadimension"
+    type="optional"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="ars_nouveau"
+    type="optional"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="unusualfishmod"
+    type="optional"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="roots"
+    type="optional"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="eternal_starlight"
+    type="optional"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="mysticalagriculture"
+    type="optional"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="bromax_battle"
+    type="optional"
+    versionRange="[3.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.bromax_melees]]
+    modId="bmm_extras"
+    type="incompatible"
+    reason="BMM Extras is now part of BROMAX's Many Melees. Remove the BMM Extras jar."
     side="BOTH"

@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "roots"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:runed_flail"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DBD",
+    " C ",
+    " S "
+  ],
+  "key": {
+    "D": {
+      "tag": "roots:runed_obsidian"
+    },
+    "B": {
+      "item": "roots:runed_obsidian"
+    },
+    "C": {
+      "item": "minecraft:chain"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:runed_flail",
+    "count": 1
+  }
+}

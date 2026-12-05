@@ -15,12 +15,15 @@ public final class BromaxMelees {
 
     public static final String MOD_ID = "bromax_melees";
 
+    public static final org.slf4j.Logger LOGGER = com.mojang.logging.LogUtils.getLogger();
+
     public BromaxMelees(IEventBus modBus) {
         BMMBlocks.BLOCKS.register(modBus);
         BMMBlockEntities.BLOCK_ENTITIES.register(modBus);
         BMMMenuTypes.MENUS.register(modBus);
         BMMItems.ITEMS.register(modBus);
         BMMCreativeTab.TABS.register(modBus);
+        com.bromax.bromaxmelees.extras.Extras.init(modBus);
         modBus.addListener(this::setup);
     }
 

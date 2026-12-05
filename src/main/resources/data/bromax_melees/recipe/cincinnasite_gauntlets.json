@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:cincinnasite_gauntlets"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "D": {
+      "item": "betternether:cincinnasite_ingot"
+    },
+    "B": {
+      "item": "betternether:cincinnasite_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:cincinnasite_gauntlets",
+    "count": 1
+  }
+}

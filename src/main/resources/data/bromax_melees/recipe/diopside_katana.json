@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gaiadimension"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:diopside_katana"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "DB ",
+    "SD "
+  ],
+  "key": {
+    "D": {
+      "item": "gaiadimension:diopside"
+    },
+    "B": {
+      "item": "gaiadimension:diopside_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:diopside_katana",
+    "count": 1
+  }
+}

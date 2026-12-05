@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:aeternium_gauntlets"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "D": {
+      "item": "betterend:aeternium_ingot"
+    },
+    "B": {
+      "item": "betterend:aeternium_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:aeternium_gauntlets",
+    "count": 1
+  }
+}

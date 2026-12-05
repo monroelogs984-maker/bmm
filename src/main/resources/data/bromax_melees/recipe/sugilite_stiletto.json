@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gaiadimension"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:sugilite_stiletto"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  B",
+    " I ",
+    "S  "
+  ],
+  "key": {
+    "B": {
+      "item": "gaiadimension:sugilite_block"
+    },
+    "I": {
+      "item": "gaiadimension:sugilite"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:sugilite_stiletto",
+    "count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "roots"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:runed_nunchaku"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  B",
+    " C ",
+    "D  "
+  ],
+  "key": {
+    "D": {
+      "tag": "roots:runed_obsidian"
+    },
+    "B": {
+      "item": "roots:runed_obsidian"
+    },
+    "C": {
+      "item": "minecraft:chain"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:runed_nunchaku",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:ironwood_claw"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "DBD",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "tag": "c:ingots/ironwood"
+    },
+    "B": {
+      "item": "twilightforest:ironwood_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:ironwood_claw",
+    "count": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:thallasium_greataxe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "II ",
+    "BS ",
+    " S "
+  ],
+  "key": {
+    "B": {
+      "item": "betterend:thallasium_block"
+    },
+    "I": {
+      "item": "betterend:thallasium_ingot"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:thallasium_greataxe",
+    "count": 1
+  }
+}

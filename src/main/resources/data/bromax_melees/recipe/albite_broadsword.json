@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gaiadimension"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:albite_broadsword"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    " D ",
+    " S "
+  ],
+  "key": {
+    "B": {
+      "item": "gaiadimension:albite_block"
+    },
+    "D": {
+      "item": "gaiadimension:albite"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:albite_broadsword",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:forgotten_executioners_sword"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "undergarden:forgotten_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "bromax_melees:cloggrum_executioners_sword"
+  },
+  "addition": {
+    "item": "undergarden:forgotten_block"
+  },
+  "result": {
+    "id": "bromax_melees:forgotten_executioners_sword",
+    "count": 1
+  }
+}

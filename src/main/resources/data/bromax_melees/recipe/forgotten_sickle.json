@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:forgotten_sickle"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "undergarden:forgotten_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "bromax_melees:cloggrum_sickle"
+  },
+  "addition": {
+    "item": "undergarden:forgotten_block"
+  },
+  "result": {
+    "id": "bromax_melees:forgotten_sickle",
+    "count": 1
+  }
+}

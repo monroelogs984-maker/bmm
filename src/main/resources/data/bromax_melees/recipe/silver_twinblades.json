@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/silver"
+      }
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:storage_blocks/silver"
+      }
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:silver_twinblades"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    " S ",
+    "DDD"
+  ],
+  "key": {
+    "D": {
+      "tag": "c:ingots/silver"
+    },
+    "B": {
+      "tag": "c:storage_blocks/silver"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:silver_twinblades",
+    "count": 1
+  }
+}

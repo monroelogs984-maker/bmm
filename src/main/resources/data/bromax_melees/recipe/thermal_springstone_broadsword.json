@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:thermal_springstone_broadsword"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    " D ",
+    " S "
+  ],
+  "key": {
+    "B": {
+      "tag": "c:ingots/thermal_springstone"
+    },
+    "D": {
+      "tag": "c:ingots/thermal_springstone"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:thermal_springstone_broadsword",
+    "count": 1
+  }
+}

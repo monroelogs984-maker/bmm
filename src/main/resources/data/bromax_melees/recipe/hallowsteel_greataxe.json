@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:hallowsteel_greataxe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "II ",
+    "BS ",
+    " S "
+  ],
+  "key": {
+    "B": {
+      "item": "primalmagick:hallowsteel_block"
+    },
+    "I": {
+      "item": "primalmagick:hallowsteel_ingot"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:hallowsteel_greataxe",
+    "count": 1
+  }
+}

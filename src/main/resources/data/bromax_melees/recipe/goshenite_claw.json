@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gaiadimension"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:goshenite_claw"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "DBD",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "gaiadimension:goshenite"
+    },
+    "B": {
+      "item": "gaiadimension:goshenite_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:goshenite_claw",
+    "count": 1
+  }
+}

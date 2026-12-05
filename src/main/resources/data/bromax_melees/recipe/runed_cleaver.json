@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "roots"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:runed_cleaver"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    " DB",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "tag": "roots:runed_obsidian"
+    },
+    "B": {
+      "item": "roots:runed_obsidian"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:runed_cleaver",
+    "count": 1
+  }
+}

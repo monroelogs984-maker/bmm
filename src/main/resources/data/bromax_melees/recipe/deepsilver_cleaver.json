@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:deepsilver_cleaver"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    " DB",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "tag": "c:ingots/deepsilver"
+    },
+    "B": {
+      "item": "eternal_starlight:deepsilver_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:deepsilver_cleaver",
+    "count": 1
+  }
+}

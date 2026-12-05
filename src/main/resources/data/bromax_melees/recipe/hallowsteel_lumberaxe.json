@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:hallowsteel_lumberaxe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " BD",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "D": {
+      "item": "primalmagick:hallowsteel_ingot"
+    },
+    "B": {
+      "item": "primalmagick:hallowsteel_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:hallowsteel_lumberaxe",
+    "count": 1
+  }
+}

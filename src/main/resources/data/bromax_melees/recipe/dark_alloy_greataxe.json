@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "goety"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:dark_alloy_greataxe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "II ",
+    "BS ",
+    " S "
+  ],
+  "key": {
+    "B": {
+      "item": "goety:dark_metal_block"
+    },
+    "I": {
+      "item": "goety:dark_ingot"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:dark_alloy_greataxe",
+    "count": 1
+  }
+}

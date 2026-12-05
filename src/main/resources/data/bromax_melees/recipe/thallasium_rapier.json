@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:thallasium_rapier"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "SD "
+  ],
+  "key": {
+    "D": {
+      "item": "betterend:thallasium_ingot"
+    },
+    "B": {
+      "item": "betterend:thallasium_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:thallasium_rapier",
+    "count": 1
+  }
+}

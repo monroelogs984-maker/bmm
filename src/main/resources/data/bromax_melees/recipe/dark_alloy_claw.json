@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "goety"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:dark_alloy_claw"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "DBD",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "goety:dark_ingot"
+    },
+    "B": {
+      "item": "goety:dark_metal_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:dark_alloy_claw",
+    "count": 1
+  }
+}

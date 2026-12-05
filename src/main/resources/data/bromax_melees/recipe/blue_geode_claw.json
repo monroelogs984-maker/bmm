@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:blue_geode_claw"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "DBD",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "wyrmroost:blue_geode"
+    },
+    "B": {
+      "item": "wyrmroost:blue_geode_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:blue_geode_claw",
+    "count": 1
+  }
+}

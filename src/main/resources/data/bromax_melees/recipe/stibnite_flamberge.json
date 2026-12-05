@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gaiadimension"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:stibnite_flamberge"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "DBD",
+    "MSM"
+  ],
+  "key": {
+    "D": {
+      "item": "gaiadimension:stibnite"
+    },
+    "B": {
+      "item": "gaiadimension:stibnite_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "M": {
+      "item": "minecraft:magma_cream"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:stibnite_flamberge",
+    "count": 1
+  }
+}

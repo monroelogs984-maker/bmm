@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:forgotten_trident"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "undergarden:forgotten_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "bromax_melees:cloggrum_trident"
+  },
+  "addition": {
+    "item": "undergarden:forgotten_block"
+  },
+  "result": {
+    "id": "bromax_melees:forgotten_trident",
+    "count": 1
+  }
+}

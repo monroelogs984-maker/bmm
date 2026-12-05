@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/copper"
+      }
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:storage_blocks/copper"
+      }
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:copper_scythe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BDD",
+    "S  ",
+    "S  "
+  ],
+  "key": {
+    "D": {
+      "tag": "c:ingots/copper"
+    },
+    "B": {
+      "tag": "c:storage_blocks/copper"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:copper_scythe",
+    "count": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:unrealium_gauntlets"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "D": {
+      "tag": "c:ingots/unrealium"
+    },
+    "B": {
+      "item": "eternal_starlight:unrealium_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:unrealium_gauntlets",
+    "count": 1
+  }
+}

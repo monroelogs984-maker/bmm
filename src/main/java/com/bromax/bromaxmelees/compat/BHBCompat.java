@@ -59,5 +59,16 @@ public final class BHBCompat {
         return new BHBProfile(categoryName, attacks, attrs.totalWeight);
     }
 
+    /** One tooltip line describing the weapon's reach, or null. Only call after isPresent() == true. */
+    public static String reachLine(ItemStack stack) {
+        var attrs = com.bromax.bromaxbattle.weapon.WeaponRegistry.INSTANCE.getAttributes(stack);
+        if (attrs == null) return null;
+        var shape = com.bromax.bromaxbattle.combat.AoeCalculator.shape(attrs.category);
+        if (shape == null) return null;
+        float blocks = 3f + com.bromax.bromaxbattle.combat.AoeCalculator.extraReach(attrs.category);
+        String name = shape.name().charAt(0) + shape.name().substring(1).toLowerCase(java.util.Locale.ROOT);
+        return name + " Range (" + (blocks == (int) blocks ? Integer.toString((int) blocks) : Float.toString(blocks)) + " blocks)";
+    }
+
     private BHBCompat() {}
 }

@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "abyssborne"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:crimsonite_nunchaku"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  B",
+    " C ",
+    "D  "
+  ],
+  "key": {
+    "D": {
+      "item": "abyssborne:crimsonite_ingot"
+    },
+    "B": {
+      "item": "abyssborne:crimsonite_block"
+    },
+    "C": {
+      "item": "minecraft:chain"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:crimsonite_nunchaku",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:lapis_staff"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SBS",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:lapis_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:lapis_staff",
+    "count": 1
+  }
+}

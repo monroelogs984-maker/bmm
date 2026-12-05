@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gaiadimension"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:albite_gauntlets"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "D": {
+      "item": "gaiadimension:albite"
+    },
+    "B": {
+      "item": "gaiadimension:albite_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:albite_gauntlets",
+    "count": 1
+  }
+}

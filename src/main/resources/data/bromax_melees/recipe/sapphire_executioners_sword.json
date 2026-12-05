@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mythicupgrades"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:sapphire_executioners_sword"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "mythicupgrades:mythic_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "bromax_melees:netherite_executioners_sword"
+  },
+  "addition": {
+    "item": "mythicupgrades:sapphire_block"
+  },
+  "result": {
+    "id": "bromax_melees:sapphire_executioners_sword",
+    "count": 1
+  }
+}

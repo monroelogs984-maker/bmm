@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:hallowsteel_claw"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "DBD",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "primalmagick:hallowsteel_ingot"
+    },
+    "B": {
+      "item": "primalmagick:hallowsteel_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:hallowsteel_claw",
+    "count": 1
+  }
+}

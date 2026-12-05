@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "abyssborne"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:amaryllium_nunchaku"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  B",
+    " C ",
+    "D  "
+  ],
+  "key": {
+    "D": {
+      "item": "abyssborne:amaryllium_ingot"
+    },
+    "B": {
+      "item": "abyssborne:amaryllium_block"
+    },
+    "C": {
+      "item": "minecraft:chain"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:amaryllium_nunchaku",
+    "count": 1
+  }
+}

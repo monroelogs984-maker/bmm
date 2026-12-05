@@ -20,10 +20,13 @@ public enum WeaponCategory {
     FLAMBERGE          (WeaponGroup.SWORD),
     EXECUTIONERS_SWORD (WeaponGroup.SWORD),
     FALCHION           (WeaponGroup.SWORD),
+    TWINBLADES         (WeaponGroup.SWORD),
 
     // ---- Knives ----
     DAGGER             (WeaponGroup.KNIFE),
     HUNTERS_KNIFE      (WeaponGroup.KNIFE),
+    SAI                (WeaponGroup.KNIFE),
+    STILETTO           (WeaponGroup.KNIFE),
 
     // ---- Polearms ----
     SPEAR              (WeaponGroup.POLEARM),
@@ -31,6 +34,7 @@ public enum WeaponCategory {
     HALBERD            (WeaponGroup.POLEARM),
     GLAIVE             (WeaponGroup.POLEARM),
     LANCE              (WeaponGroup.POLEARM),
+    PIKE               (WeaponGroup.POLEARM),
 
     // ---- Blunt ----
     MACE               (WeaponGroup.BLUNT),
@@ -44,6 +48,7 @@ public enum WeaponCategory {
     BATTLEAXE          (WeaponGroup.AXE),
     CLEAVER            (WeaponGroup.AXE),
     LUMBERAXE          (WeaponGroup.AXE),
+    GREATAXE           (WeaponGroup.AXE),
 
     // ---- Other melee ----
     SCYTHE             (WeaponGroup.OTHER),
@@ -53,11 +58,7 @@ public enum WeaponCategory {
     NUNCHAKU           (WeaponGroup.OTHER),
     QUARTERSTAFF       (WeaponGroup.OTHER),
     WHIP               (WeaponGroup.OTHER),
-    STAFF              (WeaponGroup.OTHER),
-
-    // ---- BMM 1.19.2+ additions ----
-    SAI                (WeaponGroup.KNIFE),
-    TWINBLADES         (WeaponGroup.SWORD);
+    STAFF              (WeaponGroup.OTHER);
 
     private final WeaponGroup group;
 

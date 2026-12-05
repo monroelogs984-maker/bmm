@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gaiadimension"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:diopside_gauntlets"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "D": {
+      "item": "gaiadimension:diopside"
+    },
+    "B": {
+      "item": "gaiadimension:diopside_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:diopside_gauntlets",
+    "count": 1
+  }
+}

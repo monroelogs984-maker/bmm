@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "abyssborne"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:crimsonite_gauntlets"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "D": {
+      "item": "abyssborne:crimsonite_ingot"
+    },
+    "B": {
+      "item": "abyssborne:crimsonite_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:crimsonite_gauntlets",
+    "count": 1
+  }
+}

@@ -111,9 +111,9 @@ public final class BMMEvents {
         if (!attacker.getOffhandItem().isEmpty()) return;
 
         float multiplier = switch (level) {
-            case 1 -> 1.10f;
+            case 1 -> 1.15f;
             case 2 -> 1.25f;
-            default -> 1.40f;
+            default -> 1.35f;
         };
         event.setAmount(event.getAmount() * multiplier);
     }
@@ -124,8 +124,8 @@ public final class BMMEvents {
 
         float pierceFraction = switch (level) {
             case 1 -> 0.15f;
-            case 2 -> 0.40f;
-            default -> 0.75f;
+            case 2 -> 0.35f;
+            default -> 0.60f;
         };
 
         LivingEntity target = event.getEntity();
@@ -144,8 +144,8 @@ public final class BMMEvents {
 
         float slow = switch (level) {
             case 1 -> -0.20f;
-            case 2 -> -0.40f;
-            default -> -0.70f;
+            case 2 -> -0.35f;
+            default -> -0.55f;
         };
         int durationTicks = switch (level) {
             case 1 -> 36;  // 1.8s
@@ -168,11 +168,13 @@ public final class BMMEvents {
                                       IWeaponCategoryItem weaponItem) {
         int level = traitLevel(profile, WeaponTrait.R);
         if (level == 0) return;
+        // bosses can't be executed
+        if (event.getEntity().getType().is(net.neoforged.neoforge.common.Tags.EntityTypes.BOSSES)) return;
 
         float multiplier = switch (level) {
-            case 1 -> 0.6f;
-            case 2 -> 1.2f;
-            default -> 1.8f;
+            case 1 -> 0.5f;
+            case 2 -> 1.0f;
+            default -> 1.6f;
         };
 
         float effectiveDamage = (weaponItem instanceof BMMWeapon bmmWeapon)

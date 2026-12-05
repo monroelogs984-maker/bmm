@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:fiery_gauntlets"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "D": {
+      "tag": "c:ingots/fiery"
+    },
+    "B": {
+      "item": "twilightforest:fiery_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:fiery_gauntlets",
+    "count": 1
+  }
+}

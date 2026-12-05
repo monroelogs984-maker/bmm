@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "abyssborne"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:crimsonite_claw"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "DBD",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "abyssborne:crimsonite_ingot"
+    },
+    "B": {
+      "item": "abyssborne:crimsonite_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:crimsonite_claw",
+    "count": 1
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/silver"
+      }
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:storage_blocks/silver"
+      }
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:silver_executioners_sword"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    " B ",
+    " S "
+  ],
+  "key": {
+    "D": {
+      "tag": "c:ingots/silver"
+    },
+    "B": {
+      "tag": "c:storage_blocks/silver"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:silver_executioners_sword",
+    "count": 1
+  }
+}

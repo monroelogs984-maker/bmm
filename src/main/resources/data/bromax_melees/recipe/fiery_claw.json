@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:fiery_claw"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "DBD",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "tag": "c:ingots/fiery"
+    },
+    "B": {
+      "item": "twilightforest:fiery_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:fiery_claw",
+    "count": 1
+  }
+}

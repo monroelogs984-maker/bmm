@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:flaming_ruby_whip"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "betternether:flaming_ruby_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "bromax_melees:nether_ruby_whip"
+  },
+  "addition": {
+    "item": "minecraft:sculk_catalyst"
+  },
+  "result": {
+    "id": "bromax_melees:flaming_ruby_whip",
+    "count": 1
+  }
+}

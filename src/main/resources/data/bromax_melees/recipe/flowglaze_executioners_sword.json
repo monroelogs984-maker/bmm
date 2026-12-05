@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:flowglaze_executioners_sword"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "eternal_starlight:flowglaze_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "bromax_melees:glacite_executioners_sword"
+  },
+  "addition": {
+    "item": "eternal_starlight:flowglaze"
+  },
+  "result": {
+    "id": "bromax_melees:flowglaze_executioners_sword",
+    "count": 1
+  }
+}

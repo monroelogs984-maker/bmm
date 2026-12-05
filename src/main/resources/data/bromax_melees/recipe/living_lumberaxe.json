@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "roots"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:living_lumberaxe"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " BD",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "D": {
+      "tag": "minecraft:logs"
+    },
+    "B": {
+      "item": "minecraft:gold_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:living_lumberaxe",
+    "count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gaiadimension"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:sugilite_executioners_sword"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    " B ",
+    " S "
+  ],
+  "key": {
+    "D": {
+      "item": "gaiadimension:sugilite"
+    },
+    "B": {
+      "item": "gaiadimension:sugilite_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:sugilite_executioners_sword",
+    "count": 1
+  }
+}

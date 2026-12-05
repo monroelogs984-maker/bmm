@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gaiadimension"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:benitoite_gauntlets"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "D": {
+      "item": "gaiadimension:benitoite"
+    },
+    "B": {
+      "item": "gaiadimension:benitoite_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:benitoite_gauntlets",
+    "count": 1
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cucumber"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:prudentium_flail"
+    }
+  ],
+  "type": "cucumber:shaped_transfer_damage",
+  "transfer_components": true,
+  "pattern": [
+    " G ",
+    "BWB",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "mysticalagriculture:prudentium_gemstone_block"
+    },
+    "B": {
+      "item": "mysticalagriculture:prudentium_ingot_block"
+    },
+    "W": {
+      "item": "bromax_melees:inferium_flail"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:prudentium_flail",
+    "count": 1
+  }
+}

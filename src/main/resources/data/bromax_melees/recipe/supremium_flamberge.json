@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cucumber"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:supremium_flamberge"
+    }
+  ],
+  "type": "cucumber:shaped_transfer_damage",
+  "transfer_components": true,
+  "pattern": [
+    " G ",
+    "BWB",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "mysticalagriculture:supremium_gemstone_block"
+    },
+    "B": {
+      "item": "mysticalagriculture:supremium_ingot_block"
+    },
+    "W": {
+      "item": "bromax_melees:imperium_flamberge"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:supremium_flamberge",
+    "count": 1
+  }
+}

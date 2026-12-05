@@ -33,6 +33,10 @@ public final class BMMClientEvents {
         }
         if (insertAt < 0) insertAt = tooltip.size();
 
+        if (com.bromax.bromaxmelees.compat.BHBCompat.isPresent()) {
+            String reach = com.bromax.bromaxmelees.compat.BHBCompat.reachLine(event.getItemStack());
+            if (reach != null) tooltip.add(insertAt++, Component.literal(reach).withStyle(ChatFormatting.AQUA));
+        }
         for (WeaponTrait.Instance t : profile.traits) {
             tooltip.add(insertAt++, Component.literal(traitDisplayName(t)).withStyle(ChatFormatting.AQUA));
         }

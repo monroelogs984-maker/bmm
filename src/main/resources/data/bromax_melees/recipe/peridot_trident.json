@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mythicupgrades"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:peridot_trident"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "mythicupgrades:mythic_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "bromax_melees:netherite_trident"
+  },
+  "addition": {
+    "item": "mythicupgrades:peridot_block"
+  },
+  "result": {
+    "id": "bromax_melees:peridot_trident",
+    "count": 1
+  }
+}

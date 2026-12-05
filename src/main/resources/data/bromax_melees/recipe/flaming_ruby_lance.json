@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:flaming_ruby_lance"
+    }
+  ],
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "betternether:flaming_ruby_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "bromax_melees:nether_ruby_lance"
+  },
+  "addition": {
+    "item": "minecraft:sculk_catalyst"
+  },
+  "result": {
+    "id": "bromax_melees:flaming_ruby_lance",
+    "count": 1
+  }
+}

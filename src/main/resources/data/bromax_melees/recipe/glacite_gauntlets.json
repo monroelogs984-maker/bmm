@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:glacite_gauntlets"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "D": {
+      "tag": "c:gems/glacite"
+    },
+    "B": {
+      "item": "eternal_starlight:glacite_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:glacite_gauntlets",
+    "count": 1
+  }
+}

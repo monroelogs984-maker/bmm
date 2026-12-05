@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:amaramber_claw"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "DBD",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "tag": "c:ingots/amaramber"
+    },
+    "B": {
+      "tag": "c:ingots/amaramber"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:amaramber_claw",
+    "count": 1
+  }
+}

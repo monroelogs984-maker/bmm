@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "cucumber"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:awakened_supremium_nunchaku"
+    }
+  ],
+  "type": "cucumber:shaped_transfer_damage",
+  "transfer_components": true,
+  "pattern": [
+    " G ",
+    "BWB",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "mysticalagriculture:awakened_supremium_gemstone_block"
+    },
+    "B": {
+      "item": "mysticalagriculture:awakened_supremium_ingot_block"
+    },
+    "W": {
+      "item": "bromax_melees:supremium_nunchaku"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:awakened_supremium_nunchaku",
+    "count": 1
+  }
+}
