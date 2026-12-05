@@ -8,7 +8,7 @@
 - A reach line in weapon tooltips (with BHB 3.0).
 
 ## Changed
-- Traits rebalanced: Two-Handed 5/11/12%, Armor Piercing 20/45/70%, Hard Strike 20/40/50% slow for 1.5/1.7/2s, Rageful 0.3/0.7/1x damage and no longer affects bosses.
+- Traits rebalanced: Two-Handed 5/11/16%, Armor Piercing 20/45/70%, Hard Strike 20/40/50% slow for 1.5/1.7/2s, Rageful 0.4/0.8/1.2x damage and no longer affects bosses.
 - With BHB 3.0, BMM weapons no longer stack BHB's two-handed bonus on top of the trait.
 - Longer zweihander, shorter halberd, all gold textures redrawn.
 - Sai listed with the knives.

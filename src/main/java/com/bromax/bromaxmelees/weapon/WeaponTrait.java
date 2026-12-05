@@ -8,13 +8,13 @@ package com.bromax.bromaxmelees.weapon;
  *          AP1: 20%    AP2: 45%    AP3: 70%
  *
  * TH  — Two-Handed:     damage bonus when the offhand slot is empty
- *          TH1: +5%    TH2: +11%   TH3: +12%
+ *          TH1: +5%    TH2: +11%   TH3: +16%
  *
  * HS  — Hard Strike:    movement speed reduction on hit (an attribute, NOT a potion effect)
  *          HS1: −20% for 1.5s    HS2: −40% for 1.7s    HS3: −50% for 2.0s
  *
  * R   — Rageful:        finishes off a non-boss left below a multiple of the weapon's damage
- *          R1: 0.3×    R2: 0.7×    R3: 1.0×
+ *          R1: 0.4×    R2: 0.8×    R3: 1.2×
  */
 public enum WeaponTrait {
 

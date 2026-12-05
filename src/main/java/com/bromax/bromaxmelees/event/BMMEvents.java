@@ -113,7 +113,7 @@ public final class BMMEvents {
         float multiplier = switch (level) {
             case 1 -> 1.05f;
             case 2 -> 1.11f;
-            default -> 1.12f;
+            default -> 1.16f;
         };
         event.setAmount(event.getAmount() * multiplier);
     }
@@ -172,9 +172,9 @@ public final class BMMEvents {
         if (event.getEntity().getType().is(net.neoforged.neoforge.common.Tags.EntityTypes.BOSSES)) return;
 
         float multiplier = switch (level) {
-            case 1 -> 0.3f;
-            case 2 -> 0.7f;
-            default -> 1.0f;
+            case 1 -> 0.4f;
+            case 2 -> 0.8f;
+            default -> 1.2f;
         };
 
         float effectiveDamage = (weaponItem instanceof BMMWeapon bmmWeapon)
