@@ -2,7 +2,7 @@ plugins {
     id 'net.neoforged.gradle.userdev' version '7.1.38'
 }
 
-version = '2.0.0-1.21.1'
+version = '2.1.0-1.21.1'
 group = 'com.bromax.bromaxmelees'
 
 base {
@@ -25,7 +25,7 @@ runs {
 
 dependencies {
     implementation "net.neoforged:neoforge:21.1.233"
-    compileOnly files('libs/ars_nouveau-1.21.1-5.13.4.jar') // soft dependency, local copy
+    compileOnly files('libs/ars_nouveau-1.21.1-5.14.0.jar') // soft dependency, local copy
     compileOnly files('/home/glenn/mc-modding/mod-dev/bhb/build/libs/bromax_battle-3.0.0-Neoforge1.21.1.jar')
 }
 

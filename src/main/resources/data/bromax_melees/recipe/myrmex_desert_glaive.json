@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:myrmex_desert_glaive"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  B",
+    " SD",
+    "S  "
+  ],
+  "key": {
+    "D": {
+      "item": "iceandfire:myrmex_desert_chitin"
+    },
+    "B": {
+      "item": "iceandfire:myrmex_desert_resin_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:myrmex_desert_glaive",
+    "count": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "theabyss"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:phantom_cleaver"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    " DB",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "theabyss:phantom_ingot"
+    },
+    "B": {
+      "item": "theabyss:phantom_soul_item"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:phantom_cleaver",
+    "count": 1
+  }
+}

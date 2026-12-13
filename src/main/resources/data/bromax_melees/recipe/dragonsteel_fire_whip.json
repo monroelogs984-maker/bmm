@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:dragonsteel_fire_whip"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " BD",
+    " L ",
+    " S "
+  ],
+  "key": {
+    "D": {
+      "item": "iceandfire:dragonsteel_fire_ingot"
+    },
+    "B": {
+      "item": "iceandfire:dragonsteel_fire_block"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:dragonsteel_fire_whip",
+    "count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:dragonbone_stiletto"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  B",
+    " I ",
+    "S  "
+  ],
+  "key": {
+    "B": {
+      "item": "iceandfire:dragon_bone_block"
+    },
+    "I": {
+      "item": "iceandfire:dragonbone"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:dragonbone_stiletto",
+    "count": 1
+  }
+}

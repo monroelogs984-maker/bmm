@@ -1,0 +1,41 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturgictinkerer"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:ichorium_longsword"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer"
+    }
+  ],
+  "key": {
+    "D": {
+      "tag": "c:ingots/ichorium"
+    },
+    "B": {
+      "tag": "c:ingots/ichorium"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    " D ",
+    " B ",
+    " S "
+  ],
+  "research": {
+    "entry": "thaumaturgictinkerer:ichor_tools"
+  },
+  "result": {
+    "id": "bromax_melees:ichorium_longsword"
+  },
+  "vis": 75
+}

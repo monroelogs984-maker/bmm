@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:dragonbone_cleaver"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    " DB",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "iceandfire:dragonbone"
+    },
+    "B": {
+      "item": "iceandfire:dragon_bone_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:dragonbone_cleaver",
+    "count": 1
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "theabyss"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:phantom_flamberge"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "DBD",
+    "MSM"
+  ],
+  "key": {
+    "D": {
+      "item": "theabyss:phantom_ingot"
+    },
+    "B": {
+      "item": "theabyss:phantom_soul_item"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "M": {
+      "item": "minecraft:magma_cream"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:phantom_flamberge",
+    "count": 1
+  }
+}

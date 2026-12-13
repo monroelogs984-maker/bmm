@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "theabyss"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:fusion_whip"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " BD",
+    " L ",
+    " S "
+  ],
+  "key": {
+    "D": {
+      "item": "theabyss:fusion_ingot"
+    },
+    "B": {
+      "item": "theabyss:fusion_ingot"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:fusion_whip",
+    "count": 1
+  }
+}

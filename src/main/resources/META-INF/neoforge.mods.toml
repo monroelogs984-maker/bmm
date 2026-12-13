@@ -4,7 +4,7 @@ license="Creative Commons 4.0"
 
 [[mods]]
     modId="bromax_melees"
-    version="2.0.0-1.21.1"
+    version="2.1.0-1.21.1"
     displayName="BROMAX's Many Melees"
     description="Weapon content mod for BROMAX's Haphazard Battle: 40 melee weapon types in iron, gold, diamond and netherite, plus materials from supported mods."
 

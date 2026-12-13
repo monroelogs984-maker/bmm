@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "theabyss"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:knight_sickle"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "B  ",
+    " S "
+  ],
+  "key": {
+    "D": {
+      "item": "theabyss:knight_ingot"
+    },
+    "B": {
+      "item": "theabyss:icora_stone"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:knight_sickle",
+    "count": 1
+  }
+}

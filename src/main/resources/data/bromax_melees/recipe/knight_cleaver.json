@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "theabyss"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:knight_cleaver"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    " DB",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "theabyss:knight_ingot"
+    },
+    "B": {
+      "item": "theabyss:icora_stone"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:knight_cleaver",
+    "count": 1
+  }
+}

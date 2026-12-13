@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "theabyss"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:fusion_cleaver"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    " DB",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "theabyss:fusion_ingot"
+    },
+    "B": {
+      "item": "theabyss:fusion_ingot"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:fusion_cleaver",
+    "count": 1
+  }
+}

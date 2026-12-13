@@ -118,20 +118,23 @@ public final class ModdedTier implements IBMMTier {
     /** Tier name used for lang keys, e.g. "fiery" for prefix "fiery_". */
     public String name() { return prefix.substring(0, prefix.length() - 1); }
 
-    public int bonusLines()                        { return bonusLines; }
+    public int bonusLines()                        { return off() ? 0 : bonusLines; }
     public boolean isPersistent()                  { return persistent; }
-    public List<AttributeBonus> attributeBonuses() { return attributeBonuses; }
+    public List<AttributeBonus> attributeBonuses() { return off() ? List.of() : attributeBonuses; }
+
+    /** Switched off by the modpack (ExtrasConfig.disabledMaterialBonuses). */
+    private boolean off() { return com.bromax.bromaxmelees.extras.ExtrasConfig.bonusDisabled(name()); }
 
     public void onHit(LivingEntity target, LivingEntity attacker, float dealt) {
-        if (hitEffect != null) hitEffect.apply(target, attacker, dealt);
+        if (hitEffect != null && !off()) hitEffect.apply(target, attacker, dealt);
     }
 
     public float modifyDamage(LivingEntity target, LivingEntity attacker, float amount) {
-        return damageModifier != null ? damageModifier.apply(target, attacker, amount) : amount;
+        return damageModifier != null && !off() ? damageModifier.apply(target, attacker, amount) : amount;
     }
 
     public void inventoryTick(ItemStack stack, Player player, boolean selected) {
-        if (inventoryEffect != null) inventoryEffect.tick(stack, player, selected);
+        if (inventoryEffect != null && !off()) inventoryEffect.tick(stack, player, selected);
     }
 
     public void applyCraftEnchants(ItemStack stack, Level level) {
@@ -158,7 +161,7 @@ public final class ModdedTier implements IBMMTier {
     @Override public float getAttackDamageBonus()               { return 0.0f; }
     @Override public TagKey<Block> getIncorrectBlocksForDrops() { return incorrectBlocks; }
     @Override public int getEnchantmentValue()                  { return enchantmentValue; }
-    @Override public int getLootingBonus()                      { return lootingBonus; }
+    @Override public int getLootingBonus()                      { return off() ? 0 : lootingBonus; }
 
     @Override
     public Ingredient getRepairIngredient() {

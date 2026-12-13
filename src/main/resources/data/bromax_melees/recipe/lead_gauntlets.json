@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "embers_reborn"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:lead_gauntlets"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "D": {
+      "item": "embers_reborn:lead_ingot"
+    },
+    "B": {
+      "item": "embers_reborn:lead_block"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:lead_gauntlets",
+    "count": 1
+  }
+}

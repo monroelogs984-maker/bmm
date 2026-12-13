@@ -38,6 +38,13 @@ public final class Extras {
         CommonMetalsCompat.register();
         EternalStarlightCompat.register();
         MysticalAgricultureCompat.register();
+        EmbersCompat.register();
+        BotaniaCompat.register();
+        IceAndFireCompat.register();
+        ThaumaturgeCompat.register();
+        ThaumaturgicTinkererCompat.register();
+        TheAbyssCompat.register();
+        RootsWardedCompat.register();
         VanillaGemsCompat.register();
 
         for (var entry : java.util.List.copyOf(ExtrasItems.ITEMS.getEntries())) {

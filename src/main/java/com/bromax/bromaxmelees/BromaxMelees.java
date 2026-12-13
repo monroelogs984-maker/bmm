@@ -7,6 +7,8 @@ import com.bromax.bromaxmelees.item.BMMCreativeTab;
 import com.bromax.bromaxmelees.item.BMMItems;
 import com.bromax.bromaxmelees.item.BMMMenuTypes;
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.config.ModConfig;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 
@@ -17,7 +19,10 @@ public final class BromaxMelees {
 
     public static final org.slf4j.Logger LOGGER = com.mojang.logging.LogUtils.getLogger();
 
-    public BromaxMelees(IEventBus modBus) {
+    public BromaxMelees(IEventBus modBus, ModContainer container) {
+        container.registerConfig(ModConfig.Type.COMMON, com.bromax.bromaxmelees.extras.ExtrasConfig.SPEC);
+        modBus.addListener(net.neoforged.fml.event.config.ModConfigEvent.Loading.class, com.bromax.bromaxmelees.extras.ExtrasConfig::onLoad);
+        modBus.addListener(net.neoforged.fml.event.config.ModConfigEvent.Reloading.class, com.bromax.bromaxmelees.extras.ExtrasConfig::onLoad);
         BMMBlocks.BLOCKS.register(modBus);
         BMMBlockEntities.BLOCK_ENTITIES.register(modBus);
         BMMMenuTypes.MENUS.register(modBus);

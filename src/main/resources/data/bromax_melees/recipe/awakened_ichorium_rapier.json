@@ -1,0 +1,86 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturgictinkerer"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:awakened_ichorium_rapier"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 50
+    },
+    {
+      "aspect": "thaumaturge:desiderium",
+      "amount": 64
+    },
+    {
+      "aspect": "thaumaturge:spiritus",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:aversio",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:vitreus",
+      "amount": 16
+    }
+  ],
+  "catalyst": {
+    "item": "bromax_melees:ichorium_rapier"
+  },
+  "components": [
+    {
+      "tag": "c:ingots/ichorium"
+    },
+    {
+      "item": "thaumaturgictinkerer:ichor"
+    },
+    {
+      "item": "thaumaturge:elemental_sword"
+    },
+    {
+      "item": "minecraft:cactus"
+    },
+    {
+      "tag": "c:nuggets/ichorium"
+    },
+    {
+      "tag": "c:nuggets/ichorium"
+    },
+    {
+      "tag": "c:nuggets/ichorium"
+    },
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "thaumaturge:focus_3"
+    },
+    {
+      "item": "thaumaturgictinkerer:ichor_cloth"
+    }
+  ],
+  "instability": 15,
+  "research": {
+    "entry": "thaumaturgictinkerer:ichorium_sword_awakened"
+  },
+  "result": {
+    "id": "bromax_melees:awakened_ichorium_rapier",
+    "count": 1
+  }
+}
