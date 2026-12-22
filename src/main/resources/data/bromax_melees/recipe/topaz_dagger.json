@@ -17,7 +17,7 @@
     "item": "bromax_melees:netherite_dagger"
   },
   "addition": {
-    "item": "mythicupgrades:topaz_block"
+    "item": "mythicupgrades:topaz_ingot"
   },
   "result": {
     "id": "bromax_melees:topaz_dagger",

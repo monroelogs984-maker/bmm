@@ -45,6 +45,10 @@ public final class Extras {
         ThaumaturgicTinkererCompat.register();
         TheAbyssCompat.register();
         RootsWardedCompat.register();
+        BetterNetherDiamondCompat.register();   // 2.2.0
+        AstralSorceryCompat.register();
+        IceAndFireElementalCompat.register();
+        PestilenceCompat.register();
         VanillaGemsCompat.register();
 
         for (var entry : java.util.List.copyOf(ExtrasItems.ITEMS.getEntries())) {

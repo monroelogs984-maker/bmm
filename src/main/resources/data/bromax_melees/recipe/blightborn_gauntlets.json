@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bromaxpestilence"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:blightborn_gauntlets"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " B ",
+    "   "
+  ],
+  "key": {
+    "D": {
+      "item": "bromaxpestilence:blightmass"
+    },
+    "B": {
+      "item": "bromaxpestilence:blightmass"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:blightborn_gauntlets",
+    "count": 1
+  }
+}

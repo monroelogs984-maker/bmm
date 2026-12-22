@@ -30,7 +30,7 @@
       "tag": "c:storage_blocks/steel"
     },
     "I": {
-      "tag": "c:ingots/steel"
+      "tag": "c:storage_blocks/steel"
     },
     "S": {
       "item": "minecraft:stick"

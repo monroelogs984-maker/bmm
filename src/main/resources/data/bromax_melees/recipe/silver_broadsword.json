@@ -30,7 +30,7 @@
       "tag": "c:storage_blocks/silver"
     },
     "D": {
-      "tag": "c:ingots/silver"
+      "tag": "c:storage_blocks/silver"
     },
     "S": {
       "item": "minecraft:stick"

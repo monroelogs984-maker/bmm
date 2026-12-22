@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bromaxpestilence"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:hallowed_twinblades"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    " S ",
+    "DDD"
+  ],
+  "key": {
+    "D": {
+      "item": "bromaxpestilence:hallowed_steel"
+    },
+    "B": {
+      "item": "bromaxpestilence:hallowed_steel"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:hallowed_twinblades",
+    "count": 1
+  }
+}

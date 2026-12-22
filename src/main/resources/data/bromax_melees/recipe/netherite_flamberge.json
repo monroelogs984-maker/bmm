@@ -7,7 +7,7 @@
     "item": "bromax_melees:diamond_flamberge"
   },
   "addition": {
-    "item": "minecraft:netherite_block"
+    "item": "minecraft:netherite_ingot"
   },
   "result": {
     "id": "bromax_melees:netherite_flamberge",

@@ -13,7 +13,7 @@
   ],
   "key": {
     "D": {
-      "tag": "wyrmroost:platinum_ingots"
+      "item": "wyrmroost:platinum_block"
     },
     "B": {
       "item": "wyrmroost:platinum_block"

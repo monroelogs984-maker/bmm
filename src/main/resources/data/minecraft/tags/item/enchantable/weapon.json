@@ -11477,6 +11477,1286 @@
     {
       "id": "bromax_melees:warded_zweihander",
       "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_battleaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_broadsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_claw",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_cleaver",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_dagger",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_executioners_sword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_falchion",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_flail",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_flamberge",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_gauntlets",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_glaive",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_greataxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_greathammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_greatsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_halberd",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_hammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_handaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_hunters_knife",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_katana",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_lance",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_longsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_lumberaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_mace",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_nunchaku",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_pike",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_rapier",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_sabre",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_sai",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_scythe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_shortsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_sickle",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_spear",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_staff",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_stiletto",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_trident",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_twinblades",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_warhammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_whip",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:cincinnasite_diamond_zweihander",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_battleaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_broadsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_claw",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_cleaver",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_dagger",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_executioners_sword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_falchion",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_flail",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_flamberge",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_gauntlets",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_glaive",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_greataxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_greathammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_greatsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_halberd",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_hammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_handaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_hunters_knife",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_katana",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_lance",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_longsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_lumberaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_mace",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_nunchaku",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_pike",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_rapier",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_sabre",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_sai",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_scythe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_shortsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_sickle",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_spear",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_staff",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_stiletto",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_trident",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_twinblades",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_warhammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_whip",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:crystal_zweihander",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_battleaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_broadsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_claw",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_cleaver",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_dagger",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_executioners_sword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_falchion",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_flail",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_flamberge",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_gauntlets",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_glaive",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_greataxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_greathammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_greatsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_halberd",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_hammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_handaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_hunters_knife",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_katana",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_lance",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_longsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_lumberaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_mace",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_nunchaku",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_pike",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_rapier",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_sabre",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_sai",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_scythe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_shortsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_sickle",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_spear",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_staff",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_stiletto",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_trident",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_twinblades",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_warhammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_whip",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iridescent_crystal_zweihander",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_battleaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_broadsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_claw",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_cleaver",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_dagger",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_executioners_sword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_falchion",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_flail",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_flamberge",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_gauntlets",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_glaive",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_greataxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_greathammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_greatsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_halberd",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_hammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_handaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_hunters_knife",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_katana",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_lance",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_longsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_lumberaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_mace",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_nunchaku",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_pike",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_rapier",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_sabre",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_sai",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_scythe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_shortsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_sickle",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_spear",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_staff",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_stiletto",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_trident",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_twinblades",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_warhammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_whip",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:flamed_dragonbone_zweihander",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_battleaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_broadsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_claw",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_cleaver",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_dagger",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_executioners_sword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_falchion",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_flail",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_flamberge",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_gauntlets",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_glaive",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_greataxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_greathammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_greatsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_halberd",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_hammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_handaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_hunters_knife",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_katana",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_lance",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_longsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_lumberaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_mace",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_nunchaku",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_pike",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_rapier",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_sabre",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_sai",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_scythe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_shortsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_sickle",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_spear",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_staff",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_stiletto",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_trident",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_twinblades",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_warhammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_whip",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:iced_dragonbone_zweihander",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_battleaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_broadsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_claw",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_cleaver",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_dagger",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_executioners_sword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_falchion",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_flail",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_flamberge",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_gauntlets",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_glaive",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_greataxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_greathammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_greatsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_halberd",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_hammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_handaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_hunters_knife",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_katana",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_lance",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_longsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_lumberaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_mace",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_nunchaku",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_pike",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_rapier",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_sabre",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_sai",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_scythe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_shortsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_sickle",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_spear",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_staff",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_stiletto",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_trident",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_twinblades",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_warhammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_whip",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:lightning_dragonbone_zweihander",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_battleaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_broadsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_claw",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_cleaver",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_dagger",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_executioners_sword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_falchion",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_flail",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_flamberge",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_gauntlets",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_glaive",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_greataxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_greathammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_greatsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_halberd",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_hammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_handaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_hunters_knife",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_katana",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_lance",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_longsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_lumberaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_mace",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_nunchaku",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_pike",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_rapier",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_sabre",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_sai",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_scythe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_shortsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_sickle",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_spear",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_staff",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_stiletto",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_trident",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_twinblades",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_warhammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_whip",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:hallowed_zweihander",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_battleaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_broadsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_claw",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_cleaver",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_dagger",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_executioners_sword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_falchion",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_flail",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_flamberge",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_gauntlets",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_glaive",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_greataxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_greathammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_greatsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_halberd",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_hammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_handaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_hunters_knife",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_katana",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_lance",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_longsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_lumberaxe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_mace",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_nunchaku",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_pike",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_quarterstaff",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_rapier",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_sabre",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_sai",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_scythe",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_shortsword",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_sickle",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_spear",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_staff",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_stiletto",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_trident",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_twinblades",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_warhammer",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_whip",
+      "required": false
+    },
+    {
+      "id": "bromax_melees:blightborn_zweihander",
+      "required": false
     }
   ]
 }

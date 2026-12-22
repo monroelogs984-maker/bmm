@@ -14,7 +14,7 @@ public final class RootsCompat {
     static final ModdedTier RUNED = new ModdedTier(
             "runed_", BlockTags.INCORRECT_FOR_NETHERITE_TOOL,
             6093, 9.0f, 15, 12.8f)
-            .repairTag("roots", "runed_obsidian");
+            .repairTag("roots", "wardstone");
 
     // RootsAPI.LIVING_TOOL_TIER: 300 uses, 6.0 speed, +2 dmg, ench 19, iron mining, repaired with logs
     // damage = 1 + 3 + 2 = 6 at speed 1.6 → baseDps=9.6

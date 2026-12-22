@@ -13,7 +13,7 @@
   ],
   "key": {
     "D": {
-      "tag": "c:ingots/steeleaf"
+      "item": "twilightforest:steeleaf_block"
     },
     "B": {
       "item": "twilightforest:steeleaf_block"

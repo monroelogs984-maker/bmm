@@ -13,7 +13,7 @@
     "item": "bromax_melees:cloggrum_lumberaxe"
   },
   "addition": {
-    "item": "undergarden:forgotten_block"
+    "item": "undergarden:forgotten_ingot"
   },
   "result": {
     "id": "bromax_melees:forgotten_lumberaxe",

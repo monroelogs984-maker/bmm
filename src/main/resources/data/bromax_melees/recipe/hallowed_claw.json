@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bromaxpestilence"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "bromax_melees:hallowed_claw"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "DBD",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "bromaxpestilence:hallowed_steel"
+    },
+    "B": {
+      "item": "bromaxpestilence:hallowed_steel"
+    }
+  },
+  "result": {
+    "id": "bromax_melees:hallowed_claw",
+    "count": 1
+  }
+}

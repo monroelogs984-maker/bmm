@@ -17,7 +17,7 @@
   ],
   "key": {
     "D": {
-      "tag": "c:ingots/deepsilver"
+      "item": "eternal_starlight:deepsilver_block"
     },
     "B": {
       "item": "eternal_starlight:deepsilver_block"

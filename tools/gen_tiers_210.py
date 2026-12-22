@@ -91,6 +91,7 @@ def recipes(name, modid, spec):
         if kind in ('shaped', 'arcane'):
             r = json.load(open(f))
             D, B = (spec[1], spec[2]) if kind == 'shaped' else (spec[1], spec[1])
+            if re.search(r'(_block$|storage_blocks/)', B): D = B  # 2.2.0: block materials use blocks in every slot
             key = {}
             for k, v in r['key'].items():
                 it = v.get('item', '')
